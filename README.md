@@ -1,4 +1,4 @@
-# 5nm CMOS Full Subtractor
+# 65nm CMOS Full Subtractor
 
 36-transistor, 9-NAND2 static CMOS Full Subtractor designed, sized, laid out, and verified in 65nm CMOS.
 
