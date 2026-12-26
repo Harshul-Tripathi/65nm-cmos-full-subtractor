@@ -1,6 +1,6 @@
 # 65nm CMOS Full Subtractor
 
-36-transistor, 9-NAND2 static CMOS Full Subtractor designed, sized, laid out, and verified in 65nm CMOS (Digital VLSI Design, IIIT-Delhi, guided by Dr. Anuj Grover).
+36-transistor, 9-NAND2 static CMOS Full Subtractor designed, sized, laid out, and verified in 65nm CMOS.
 
 ## Architecture & Transistor Sizing
 
